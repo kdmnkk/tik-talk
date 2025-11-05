@@ -1,0 +1,10 @@
+<div class="form-field w-100">
+  <label>{{ label() }}</label>
+  <input
+    [type]="type()"
+    (blur)="onTouched()"
+    [disabled]="isDisabled"
+    [value]="value"
+    (input)="onChange($event.target.value)"
+  />
+</div>
