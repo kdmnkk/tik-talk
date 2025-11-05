@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'assets/styles/fonts.scss';
+@import 'assets/styles/helpers.scss';
+@import 'assets/styles/global.scss';
+
+:root {
+  --dark-color: #000;
+  --light-color: #fff;
+  --primary: #ae7aff;
+  --primary-hover: rgba(174, 122, 255, 0.2);
+  --primary-soft: rgba(174, 122, 255, 0.8);
+  --green: #98e9ab;
+  --yellow: #fae8a4;
+  --red: #e99898;
+  --green-soft: rgba(152, 233, 171, 0.8);
+  --yellow-soft: rgba(250, 232, 164, 0.8);
+  --red-soft: rgba(233, 152, 152, 0.8);
+  --gray-solid: #5F646D;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: 'JetBrains Mono', sans-serif;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+}

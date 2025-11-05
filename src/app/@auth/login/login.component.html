@@ -1,0 +1,25 @@
+<section>
+  <div class="content">
+    <div class="content__side">
+      <h1 class="h1">Вхід</h1>
+
+      <form [formGroup]="form" class="form w-100">
+        <app-input formControlName="username" label="Telegram username"/>
+        @if (form.get('username')?.invalid && form.get('username')?.touched) {
+          <span class="error">*This field is required</span>
+        }
+
+        <app-input formControlName="password" label="Пароль" type="password"/>
+         @if (form.get('password')?.invalid && form.get('password')?.touched) {
+          <span class="error">*This field is required</span>
+        }
+      </form>
+
+      <button class="btn w-100" (click)="onLogin()">Увійти</button>
+    </div>
+
+     <div class="content__side">
+      <img src="assets/images/logo-large.svg" alt="logo">
+     </div>
+  </div>
+</section>
